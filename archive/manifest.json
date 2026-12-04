@@ -1,4 +1,1 @@
-{
-  "revision": "2026-11-27",
-  "entries": {}
-}
+{"appUpdate":{"patcher":{"macos":"https://github.com/Scyne/ballyhoobros.com/releases/download/patcher-v1.0.1/BallyhooPatcher","macosSha256":"66072a3e39ee434e20fe6778ae01e675400ad909826fbda575493fdd05513db7","windows":"https://github.com/Scyne/ballyhoobros.com/releases/download/patcher-v1.0.1/BallyhooPatcher.exe","windowsSha256":"997594d2739d502bf5500c7b38e18485aeb93395baa0a5924f82a7fef756e7b0"},"version":"1.0.1"},"entries":{},"revision":"2026-12-03"}
