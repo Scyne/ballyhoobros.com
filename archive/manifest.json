@@ -1,17 +1,18 @@
 {
   "appUpdate": {
+    "version": "1.0.2",
     "patcher": {
-      "macos": "https://github.com/Scyne/ballyhoobros.com/releases/download/patcher-v1.0.1/BallyhooPatcher",
-      "macosSha256": "66072a3e39ee434e20fe6778ae01e675400ad909826fbda575493fdd05513db7",
-      "windows": "https://github.com/Scyne/ballyhoobros.com/releases/download/patcher-v1.0.1/BallyhooPatcher.exe",
-      "windowsSha256": "997594d2739d502bf5500c7b38e18485aeb93395baa0a5924f82a7fef756e7b0"
-    },
-    "version": "1.0.1"
+      "macos": "https://github.com/Scyne/ballyhoobros.com/releases/download/patcher-v1.0.2/BallyhooPatcher",
+      "macosSha256": "6e8fd56ae2572283ab56470054f50bf3d871fc33612a26034e3f7d150492eab9",
+      "windows": "https://github.com/Scyne/ballyhoobros.com/releases/download/patcher-v1.0.2/BallyhooPatcher.exe",
+      "windowsSha256": "2fcc02f3be85618389170d6fe2ec0be52b4b6af3fc966a0f89739082278457e6"
+    }
   },
   "entries": {},
-  "revision": "2026-12-04",
+  "revision": "2026-12-10",
   "notice": {
-    "message": "A new version of The Ballyhoo Explorer is available (version 1.0.1). Download the updater from the release page to patch your drive.",
-    "url": "https://github.com/Scyne/ballyhoobros.com/releases/tag/updater-v1.0.1"
+    "message": "A new version of The Ballyhoo Explorer is available (version 1.0.2). Download the updater from the release page to patch your drive.",
+    "url": "https://github.com/Scyne/ballyhoobros.com/releases/tag/updater-v1.0.2",
+    "version": "1.0.2"
   }
 }
