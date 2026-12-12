@@ -9,10 +9,10 @@
     }
   },
   "entries": {},
-  "revision": "2026-12-10",
+  "revision": "2026-12-12",
   "notice": {
     "message": "A new version of The Ballyhoo Explorer is available (version 1.0.2). Download the updater from the release page to patch your drive.",
     "url": "https://github.com/Scyne/ballyhoobros.com/releases/tag/updater-v1.0.2",
-    "version": "1.0.2"
+    "version": "1.0.1"
   }
 }
